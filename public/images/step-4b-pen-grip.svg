@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg4b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF7F6"/>
+    </linearGradient>
+    <linearGradient id="skinL4b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBE2CE"/>
+      <stop offset="100%" stop-color="#EBC1A0"/>
+    </linearGradient>
+    <linearGradient id="penGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <marker id="arrT4b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0D9488"/>
+    </marker>
+    <filter id="sh4b" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#bg4b)"/>
+  <rect x="20" y="18" width="600" height="364" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="38" y="34" width="166" height="28" rx="14" fill="#CCFBF1"/>
+  <text x="121" y="53" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#0F766E">4B 阶梯抓握细杆</text>
+  <rect x="434" y="34" width="166" height="28" rx="14" fill="#FEF3C7"/>
+  <text x="517" y="53" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="700" fill="#B45309">中指指肚抠紧 · 不漏缝</text>
+
+  <g filter="url(#sh4b)">
+    <!-- Left palm & curled fingers cross-section / three-quarter grip view around cylindrical pen -->
+    <!-- Palm base -->
+    <path d="M 80 284 L 154 218 C 176 198 206 190 236 192 C 266 194 294 206 310 226
+             C 324 246 318 282 292 298 C 262 316 218 318 184 304 L 128 338 Z"
+          fill="url(#skinL4b)" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+
+    <!-- Cylindrical pen/dowel running diagonally through palm -->
+    <rect x="132" y="156" width="234" height="26" rx="13" transform="rotate(-14 249 169)"
+          fill="url(#penGrad)" stroke="#0F172A" stroke-width="1.5"/>
+    <!-- Pen highlight stripe -->
+    <line x1="148" y1="186" x2="346" y2="136" stroke="#94A3B8" stroke-width="2" opacity="0.5"/>
+
+    <!-- Four fingers wrapping tightly over top of cylinder (Index, Middle highlighted, Ring, Pinky) -->
+    <!-- Index finger -->
+    <path d="M 166 184 C 166 142 184 128 202 132 C 216 135 218 164 210 188 C 204 202 178 202 166 184 Z"
+          fill="#F4D3B8" stroke="#1E293B" stroke-width="2.2"/>
+    <!-- MIDDLE FINGER (rehab focus - highlighted teal outline & snug pad contact on pen) -->
+    <path d="M 206 176 C 206 130 226 116 248 122 C 264 126 266 158 256 186 C 248 202 218 202 206 176 Z"
+          fill="url(#skinL4b)" stroke="#0F766E" stroke-width="3"/>
+    <!-- Ring finger -->
+    <path d="M 252 170 C 254 132 272 122 290 128 C 304 133 306 162 296 184 C 288 198 264 196 252 170 Z"
+          fill="#F4D3B8" stroke="#1E293B" stroke-width="2.2"/>
+    <!-- Pinky finger -->
+    <path d="M 294 168 C 296 138 312 132 326 138 C 338 144 338 168 330 186 C 322 198 302 194 294 168 Z"
+          fill="#EFC7A7" stroke="#1E293B" stroke-width="2.2"/>
+
+    <!-- Left thumb wrapping snug across lower side -->
+    <path d="M 146 252 C 178 228 222 222 252 234 C 268 242 266 262 248 268 C 222 276 184 278 158 282"
+          fill="#F5D3B6" stroke="#1E293B" stroke-width="2.3" stroke-linejoin="round"/>
+
+    <!-- Zero-gap focus ring on middle fingertip pressing snugly onto pen -->
+    <circle cx="232" cy="184" r="18" fill="none" stroke="#0D9488" stroke-width="2.8" stroke-dasharray="5 3"/>
+    <line x1="232" y1="88" x2="232" y2="124" stroke="#0D9488" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arrT4b)"/>
+    <text x="232" y="82" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="800" fill="#0F766E">左手中指指肚抠紧 6 秒</text>
+  </g>
+
+  <!-- Right side: 3-Stage Rod Diameter Progression Card -->
+  <rect x="404" y="106" width="194" height="246" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="501" y="132" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#0F172A">四周细杆阶梯进阶</text>
+
+  <!-- Week 1: 1.5cm -->
+  <circle cx="442" cy="176" r="19" fill="#0F766E" fill-opacity="0.16" stroke="#0F766E" stroke-width="2.4"/>
+  <text x="442" y="180" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10.5" font-weight="800" fill="#0F766E">1.5</text>
+  <text x="472" y="172" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#0F172A">第 1 周 · 粗笔</text>
+  <text x="472" y="190" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#64748B">直径约 1.5 cm</text>
+
+  <!-- Week 2: 1.0cm -->
+  <circle cx="442" cy="242" r="13.5" fill="#0D9488" fill-opacity="0.22" stroke="#0D9488" stroke-width="2.4"/>
+  <text x="442" y="246" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" font-weight="800" fill="#0F766E">1.0</text>
+  <text x="472" y="238" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#0F172A">第 2 周 · 中性笔</text>
+  <text x="472" y="256" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#64748B">直径约 1.0 cm</text>
+
+  <!-- Week 3: 0.6cm -->
+  <circle cx="442" cy="306" r="9" fill="#14B8A6" fill-opacity="0.3" stroke="#0F766E" stroke-width="2.4"/>
+  <text x="472" y="302" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#0F172A">第 3 周 · 筷子</text>
+  <text x="472" y="320" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#64748B">直径约 0.6 cm + 握力泥</text>
+
+  <text x="216" y="362" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600" fill="#475569">15 次 × 抠紧 6 秒 · 充分放松 8 秒</text>
+</svg>

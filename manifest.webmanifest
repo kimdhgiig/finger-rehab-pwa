@@ -1,0 +1,26 @@
+{
+  "name": "左手中指 28 天康复冲刺",
+  "short_name": "中指康复",
+  "description": "左手中指术后 1 个月康复冲刺跟练、精确秒级计时与 28 天打卡追踪",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F7F6",
+  "theme_color": "#0F766E",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./public/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./public/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

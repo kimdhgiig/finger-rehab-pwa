@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>左手中指 28 天康复冲刺</title>
+
+  <!-- iOS Safari PWA 全屏支持（无需装签） -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="中指康复" />
+  <meta name="theme-color" content="#0F766E" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./public/images/icon-512.png" />
+  <link rel="icon" type="image/png" href="./public/images/icon-192.png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- 顶部栏 -->
+    <header class="top-bar">
+      <div class="top-bar-inner">
+        <div>
+          <p class="top-kicker" id="header-kicker">第 1 周 · 第 1 / 28 天</p>
+          <h1 class="top-title" id="header-title">今日康复跟练</h1>
+        </div>
+        <button id="btn-safety-quick" class="icon-pill-btn" type="button" aria-label="红旗安全标准">
+          <span class="dot-red"></span>
+          <span>红旗守则</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main id="main-view" class="main-content" role="main"></main>
+
+    <!-- 底部导航栏（iPhone 拇指区友好） -->
+    <nav class="bottom-nav" aria-label="主导航">
+      <button class="nav-btn active" data-tab="today" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor" stroke="none"/></svg>
+        <span>跟练</span>
+      </button>
+      <button class="nav-btn" data-tab="tracker" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 6-7"/></svg>
+        <span>打卡曲线</span>
+      </button>
+      <button class="nav-btn" data-tab="plan" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        <span>方案图解</span>
+      </button>
+      <button class="nav-btn" data-tab="settings" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>安全设置</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- 全屏沉浸式跟练播放器 -->
+  <div id="workout-overlay" class="workout-overlay hidden" role="dialog" aria-modal="true" aria-label="康复跟练计时器"></div>
+
+  <!-- 通用弹窗（完成打卡 / 红旗守则 / 图片放大 / 添加到桌面指南） -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- Toast 轻提示 -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

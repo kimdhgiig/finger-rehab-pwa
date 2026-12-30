@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg5b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F0F9FF"/>
+    </linearGradient>
+    <linearGradient id="skin5b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBE2CE"/>
+      <stop offset="100%" stop-color="#EBC1A0"/>
+    </linearGradient>
+    <linearGradient id="iceGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <marker id="arrB5b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284C7"/>
+    </marker>
+    <filter id="sh5b" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#bg5b)"/>
+  <rect x="20" y="18" width="600" height="364" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top headers -->
+  <rect x="38" y="34" width="166" height="28" rx="14" fill="#E0F2FE"/>
+  <text x="121" y="53" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#0369A1">5B 抬高手腕冰敷</text>
+  <rect x="424" y="34" width="176" height="28" rx="14" fill="#FEF3C7"/>
+  <text x="512" y="53" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="800" fill="#B45309">按需消炎 · 隔毛巾 10 分钟</text>
+
+  <!-- Heart level dashed reference line -->
+  <line x1="48" y1="274" x2="592" y2="274" stroke="#E11D48" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <rect x="448" y="282" width="144" height="24" rx="12" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.2"/>
+  <text x="520" y="299" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#BE123C">♥ 心脏水平高度线</text>
+
+  <g filter="url(#sh5b)">
+    <!-- Soft cushion stack elevating forearm/wrist above heart level -->
+    <rect x="210" y="232" width="230" height="74" rx="24" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+    <rect x="226" y="196" width="206" height="54" rx="20" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+    <text x="328" y="280" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#475569">垫高枕头 / 靠垫</text>
+
+    <!-- Left forearm angled UPWARD above heart level resting on cushions -->
+    <path d="M 88 274 L 222 194 C 244 182 268 176 296 176 L 414 176 C 430 176 432 198 416 202 L 302 208 C 276 212 252 222 232 234 L 116 304 Z"
+          fill="url(#skin5b)" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+
+    <!-- Thin protective dry towel layer between skin and ice pack -->
+    <rect x="282" y="160" width="144" height="18" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+
+    <!-- Ice pack resting gently on top of thin towel -->
+    <rect x="294" y="114" width="120" height="48" rx="16" fill="url(#iceGrad)" stroke="#0284C7" stroke-width="2.2"/>
+    <!-- Minimalist snowflake icon inside ice pack -->
+    <g stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round">
+      <line x1="354" y1="124" x2="354" y2="152"/>
+      <line x1="340" y1="138" x2="368" y2="138"/>
+      <line x1="344" y1="128" x2="364" y2="148"/>
+      <line x1="364" y1="128" x2="344" y2="148"/>
+    </g>
+
+    <!-- Elevation upward arrow showing hand above heart -->
+    <line x1="192" y1="266" x2="192" y2="188" stroke="#0284C7" stroke-width="3" stroke-linecap="round" marker-end="url(#arrB5b)"/>
+    <text x="148" y="176" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="800" fill="#0369A1">手腕高过心脏</text>
+
+    <!-- Callouts -->
+    <line x1="418" y1="138" x2="458" y2="138" stroke="#0284C7" stroke-width="1.8"/>
+    <rect x="458" y="116" width="142" height="44" rx="12" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.5"/>
+    <text x="529" y="135" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#0369A1">冰袋（冷敷 10 分）</text>
+    <text x="529" y="152" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#475569">发胀发红发烫时用</text>
+
+    <line x1="428" y1="170" x2="458" y2="194" stroke="#64748B" stroke-width="1.8"/>
+    <rect x="458" y="176" width="142" height="42" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.5"/>
+    <text x="529" y="194" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#B45309">必垫一层薄干毛巾</text>
+    <text x="529" y="210" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#92400E">严禁冰块直接贴皮肤</text>
+  </g>
+
+  <text x="320" y="356" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="700" fill="#475569">若练后无明显肿热，平时可关闭 5B 直接结束</text>
+</svg>

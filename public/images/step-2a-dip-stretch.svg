@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg2a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF7F6"/>
+    </linearGradient>
+    <linearGradient id="skinL2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBE2CE"/>
+      <stop offset="100%" stop-color="#EBC1A0"/>
+    </linearGradient>
+    <linearGradient id="skinR2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6EEF5"/>
+      <stop offset="100%" stop-color="#CBD9E6"/>
+    </linearGradient>
+    <marker id="arrT" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <filter id="sh2" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#bg2a)"/>
+  <rect x="20" y="18" width="600" height="364" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top tags -->
+  <rect x="38" y="34" width="160" height="28" rx="14" fill="#CCFBF1"/>
+  <text x="118" y="53" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#0F766E">2A 指尖(DIP)轻牵引慢压</text>
+  <rect x="448" y="34" width="152" height="28" rx="14" fill="#FEF3C7"/>
+  <text x="524" y="53" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="700" fill="#B45309">静止稳住 50 秒 · 严禁弹震</text>
+
+  <!-- Left hand side view: Forearm + Palm + Middle finger bent at PIP ~75 deg, DIP being gently stretched -->
+  <g filter="url(#sh2)">
+    <!-- Left wrist & palm + middle finger (clean side view without confusing extra lobe) -->
+    <path d="M 52 178 L 176 164 C 206 162 232 164 252 174
+             L 322 174 C 344 174 358 186 364 206
+             L 382 278 C 386 292 384 304 374 316
+             L 344 342 C 330 352 310 340 318 322
+             L 336 296 L 324 228 L 246 226
+             C 228 242 206 254 174 256 L 52 248 Z"
+          fill="url(#skinL2)" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Anatomical bone/joint landmarks (MCP, PIP, DIP) -->
+    <!-- MCP -->
+    <circle cx="242" cy="198" r="6" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="242" y="152" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" font-weight="700" fill="#64748B">掌指关节(MCP)</text>
+
+    <!-- PIP (~75° bend) -->
+    <circle cx="344" cy="198" r="8" fill="#FEF3C7" stroke="#D97706" stroke-width="2.4"/>
+    <text x="378" y="160" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#B45309">PIP 中节自然弯 60°–90°</text>
+    <line x1="350" y1="188" x2="368" y2="167" stroke="#D97706" stroke-width="1.5" stroke-dasharray="3 2"/>
+
+    <!-- DIP joint focus ring -->
+    <circle cx="364" cy="296" r="14" fill="#0D9488" fill-opacity="0.16" stroke="#0D9488" stroke-width="2.4"/>
+    <circle cx="364" cy="296" r="5" fill="#0D9488"/>
+
+    <!-- Middle fingernail clearly on the OUTER/DORSAL edge of distal phalanx -->
+    <path d="M 374 314 L 352 336 C 348 339 344 335 348 330 L 368 310 Z" fill="#FFF1EE" stroke="#1E293B" stroke-width="1.4"/>
+
+    <!-- Right hand fingers (cool light slate-blue tint to clearly distinguish assisting RIGHT hand) gripping distal segment -->
+    <path d="M 578 232 L 456 266 C 430 274 402 288 380 308 C 370 318 378 336 396 332 L 468 312 L 578 290 Z"
+          fill="url(#skinR2)" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Right thumb assisting from below/front -->
+    <path d="M 468 312 L 404 342 C 384 352 362 350 356 338 C 350 326 364 314 386 314 L 444 294"
+          fill="url(#skinR2)" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+
+    <!-- Step ①: 1mm gentle axial distraction arrow outward along fingertip axis -->
+    <line x1="364" y1="316" x2="342" y2="366" stroke="#D97706" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arrA)"/>
+    <rect x="404" y="346" width="184" height="26" rx="13" fill="#FEF3C7"/>
+    <text x="496" y="364" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="800" fill="#B45309">① 先顺指尖轻外拽 1mm</text>
+
+    <!-- Step ②: Curved teal arrow showing slow downward DIP flexion toward palm -->
+    <path d="M 328 348 Q 272 346 254 300" fill="none" stroke="#0D9488" stroke-width="3.8" stroke-linecap="round" marker-end="url(#arrT)"/>
+    <rect x="78" y="316" width="182" height="28" rx="14" fill="#CCFBF1"/>
+    <text x="169" y="335" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="800" fill="#0F766E">② 再向掌心缓慢下压</text>
+
+    <!-- Legend pills -->
+    <text x="114" y="212" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="800" fill="#1E293B">左手中指（康复侧）</text>
+    <text x="518" y="268" text-anchor="middle" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" font-weight="800" fill="#334155">右手轻捏末节</text>
+  </g>
+</svg>
